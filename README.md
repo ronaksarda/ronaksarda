@@ -2,13 +2,13 @@
 
 I build AI agents, then work out why they are slow, why they are wrong, and who could break them.
 
-**Founding Engineer at [FschoolAI](https://fschoolai.com)** · IT student at CBIT Hyderabad, class of 2029 · **Open to AI and full-stack internships from January 2027**
+**Former intern at [FschoolAI](https://fschoolai.com)** · IT student at CBIT Hyderabad, class of 2029 · **Open to AI and full-stack internships from January 2027**
 
 [Portfolio](https://ronaksarda.github.io) · [Resume](https://ronaksarda.github.io/assets/resume/Ronak_Sarda_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ronak-sarda05/) · [Email](mailto:rockysarda18@gmail.com)
 
 ## What I've done lately
 
-- **Made an AI tutor about 10x faster.** At FschoolAI, I cut the first response from 14.9 s to 1.5 s with model routing, prompt caching and a priority queue. I have merged 22 pull requests there, including Stripe billing and a security audit.
+- **Made an AI tutor about 10x faster.** At FschoolAI, I cut the first response from 14.9 s to 1.5 s with model routing, prompt caching and a priority queue. I merged 22 pull requests there, including Stripe billing and a security audit.
 - **Won Best Use of Browserbase** in DEV's Hacktoberfest 2026 AI Challenge, Week 4, with Ghost Text.
 - **Started and led [LARPATHON](https://larpathon1.devpost.com/)**, a one-day online build sprint with 994 participants and 241 submitted projects.
 
